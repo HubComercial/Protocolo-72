@@ -10,6 +10,11 @@
 <meta property="og:title" content="Protocolo 72 | O que fazer nas primeiras 72 horas">
 <meta property="og:description" content="Guia básico de preparação civil para famílias em Portugal.">
 <meta property="og:locale" content="pt_PT">
+<meta property="og:image" content="og-cover.svg">
+<meta property="og:image:alt" content="Protocolo 72 — as primeiras 72 horas decidem tudo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
 
 <!-- Google tag -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KVD97FG7FZ"></script>
@@ -197,6 +202,19 @@ footer a{color:var(--amber)}
 .note2{color:var(--mute);font-size:.82rem;margin-top:10px}
 .cover{transition:transform .2s ease-out}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticky{transition:none}}
+.tools{display:grid;gap:16px;margin-top:26px}
+@media(min-width:820px){.tools{grid-template-columns:repeat(3,1fr)}}
+.tool{border:1px solid var(--line);background:var(--char2);padding:24px;display:flex;flex-direction:column;gap:10px}
+.tool .k{font-family:var(--display);font-weight:800;color:var(--amber);letter-spacing:.08em}
+.tool p{color:var(--mute);flex:1}
+.tool a{font-family:var(--display);font-weight:800;font-size:1.25rem;color:var(--amber);text-decoration:none}
+.tool a:hover{text-decoration:underline}
+.trust{border-top:1px solid var(--line)}
+.trust .cols{display:grid;gap:28px;margin-top:24px}
+@media(min-width:820px){.trust .cols{grid-template-columns:repeat(3,1fr)}}
+.trust p{color:var(--mute)}
+.share-btn{background:none;border:0;color:var(--amber);font:inherit;cursor:pointer;padding:0}
+.share-btn:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -207,7 +225,9 @@ footer a{color:var(--amber)}
       <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 30 28H2Z" fill="#f2a900"/><text x="16" y="25" text-anchor="middle" font-family="Arial Narrow,Arial" font-weight="800" font-size="13" fill="#16130e">72</text></svg>
       PROTOCOLO 72
     </a>
-    <a class="link" href="checklist.html">Checklist grátis</a>
+    <a class="link" href="checklist.html" data-ev="click_checklist">Checklist grátis</a>
+    <a class="link" href="amostra.html" data-ev="click_amostra">Amostra</a>
+    <a class="link" href="plano-familiar.html" data-ev="click_plano_familiar">Plano familiar</a>
     <a class="btn" data-checkout href="#comprar">Comprar</a>
   </div>
 </header>
@@ -251,10 +271,14 @@ footer a{color:var(--amber)}
 
 <!-- CHECKLIST GRÁTIS -->
 <section class="free" style="padding:0 0 clamp(52px,9vw,96px)">
-  <div class="wrap" style="border:2px solid var(--amber);padding:clamp(24px,5vw,40px)">
+  <div class="wrap">
     <h2>Comece já, sem pagar nada</h2>
-    <p style="margin-bottom:22px">Checklist interativo com tudo o que deve ter em casa. Marque o que já tem, veja o que falta e instale no telemóvel. O progresso fica guardado no seu aparelho.</p>
-    <a class="btn" href="checklist.html">Abrir o checklist grátis</a>
+    <p>Três ferramentas gratuitas para sair do zero hoje. Funcionam no telemóvel, guardam o progresso apenas no seu aparelho e podem ser consultadas sem internet depois da primeira visita.</p>
+    <div class="tools">
+      <article class="tool"><span class="k">01 · CHECKLIST</span><h3>O que ter em casa</h3><p>Marque o que já tem, veja o que falta e ajuste as quantidades ao número de pessoas.</p><a href="checklist.html" data-ev="click_checklist">Abrir o checklist →</a></article>
+      <article class="tool"><span class="k">02 · AMOSTRA</span><h3>As primeiras 6 horas</h3><p>Leia uma amostra prática do método: proteger, informar-se e comunicar sem entrar em pânico.</p><a href="amostra.html" data-ev="click_amostra">Ler a amostra →</a></article>
+      <article class="tool"><span class="k">03 · PLANO</span><h3>Plano da sua família</h3><p>Indique quem vive em casa e os riscos que mais o preocupam. Receba um plano simples para imprimir.</p><a href="plano-familiar.html" data-ev="click_plano_familiar">Criar o meu plano →</a></article>
+    </div>
   </div>
 </section>
 
@@ -320,6 +344,17 @@ footer a{color:var(--amber)}
   </div>
 </section>
 
+<section class="trust">
+  <div class="wrap">
+    <h2>Sem alarmismo. Sem promessas milagrosas.</h2>
+    <div class="cols">
+      <div><h3>Feito para Portugal</h3><p>Sismos, apagões, incêndios e cheias tratados a partir da realidade de quem cá vive, em português europeu e linguagem direta.</p></div>
+      <div><h3>Complementa as autoridades</h3><p>O Protocolo 72 ajuda a preparar-se antes e a decidir melhor durante. Nunca substitui a Proteção Civil nem o 112.</p></div>
+      <div><h3>Comece pelo que já tem</h3><p>A preparação não começa numa loja. Começa por saber onde estão a lanterna, a medicação, os documentos e quem faz o quê.</p></div>
+    </div>
+  </div>
+</section>
+
 <div class="hazard" aria-hidden="true"></div>
 <!-- OFERTA -->
 <section class="offer" id="comprar">
@@ -364,7 +399,10 @@ footer a{color:var(--amber)}
 <footer>
   <div class="wrap">
     <div class="social">
-      <a href="checklist.html">Checklist grátis</a>
+      <a href="checklist.html" data-ev="click_checklist">Checklist grátis</a>
+      <a href="amostra.html" data-ev="click_amostra">Amostra do guia</a>
+      <a href="plano-familiar.html" data-ev="click_plano_familiar">Plano familiar</a>
+      <button class="share-btn" type="button" id="share">Partilhar</button>
       <a data-instagram href="#">Instagram</a>
       <a data-telegram href="#">Telegram</a>
     </div>
@@ -406,6 +444,15 @@ var CONFIG = {
     s.classList.toggle('show',y>500 && !inOffer);
   }
   window.addEventListener('scroll',t,{passive:true});t();
+  document.querySelectorAll('[data-ev]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag)gtag('event',a.getAttribute('data-ev'))})});
+  var share=document.getElementById('share');
+  if(share)share.addEventListener('click',function(){
+    var data={title:document.title,text:'As primeiras 72 horas decidem tudo. Checklist e plano familiar gratuitos do Protocolo 72.',url:location.href};
+    if(window.gtag)gtag('event','click_partilhar');
+    if(navigator.share)navigator.share(data).catch(function(){});
+    else if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(function(){share.textContent='Link copiado'});
+  });
+  if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
 })();
 </script>
 <script>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plano familiar de emergência | Protocolo 72</title>
+<meta name="description" content="Crie gratuitamente um plano familiar simples para as primeiras 72 horas de uma emergência.">
+<meta name="theme-color" content="#16130e">
+<meta property="og:title" content="Plano familiar | Protocolo 72">
+<meta property="og:description" content="Um plano simples, feito à medida da sua casa, para imprimir e partilhar com a família.">
+<meta property="og:image" content="og-cover.svg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KVD97FG7FZ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-KVD97FG7FZ');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--char:#16130e;--char2:#1f1b14;--line:#3a3326;--paper:#efe9dc;--ink:#1b1710;--amber:#f2a900;--red:#d7372f;--txt:#e9e2d2;--mute:#a89f8b}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:'IBM Plex Sans',system-ui,sans-serif;background:var(--char);color:var(--txt);line-height:1.6}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1.02}
+.top{border-bottom:1px solid var(--line)}.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.brand{font-family:'Barlow Condensed';font-weight:800;font-size:1.45rem;color:var(--txt);text-decoration:none}.top nav{display:flex;gap:18px}.top nav a{color:var(--mute);text-decoration:none}
+.hero{padding:58px 0 34px}.kicker{color:var(--amber);font-family:'Barlow Condensed';font-weight:800;letter-spacing:.1em}
+h1{font-size:clamp(3rem,10vw,5.4rem);text-transform:uppercase;margin:10px 0 18px}h1 em{font-style:normal;color:var(--amber)}
+.lead{font-size:1.15rem;max-width:64ch}.grid{display:grid;gap:22px;margin:30px 0}@media(min-width:820px){.grid{grid-template-columns:1fr 1fr}}
+.card{border:1px solid var(--line);background:var(--char2);padding:26px}.card h2{font-size:2rem;margin-bottom:18px}
+label{display:block;margin:14px 0 6px;font-weight:600}input[type=number],input[type=text]{width:100%;padding:12px;background:var(--char);border:1px solid var(--line);color:var(--txt);font:inherit}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.check input{margin-top:5px;width:18px;height:18px;accent-color:var(--amber)}
+.btn{display:inline-block;background:var(--amber);color:var(--ink);border:2px solid var(--amber);font-family:'Barlow Condensed';font-weight:800;font-size:1.3rem;padding:12px 26px;cursor:pointer;text-decoration:none;margin:8px 8px 8px 0}
+.btn.ghost{background:transparent;color:var(--txt);border-color:var(--line)}
+#resultado{display:none;background:var(--paper);color:var(--ink);padding:34px;margin:34px 0}#resultado.show{display:block}
+#resultado h2{font-size:2.6rem}#resultado h3{font-size:1.7rem;margin:24px 0 8px}#resultado li{margin-left:20px;color:#3b3426}
+.note{color:var(--mute);font-size:.92rem}footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:.9rem}footer a{color:var(--amber)}
+@media(max-width:640px){.top nav a:not(:last-child){display:none}}
+@media print{body{background:#fff}.top,.hero,.grid,.actions,footer{display:none!important}#resultado{display:block!important;border:2px solid #111;margin:0}.wrap{max-width:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">▲ PROTOCOLO 72</a><nav><a href="checklist.html">Checklist</a><a href="amostra.html">Amostra</a><a href="index.html#guia">Guia completo</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+<p class="kicker">FERRAMENTA GRATUITA</p>
+<h1>O plano da <em>sua família</em></h1>
+<p class="lead">Responda em menos de um minuto e receba um plano simples para imprimir, guardar no telemóvel e combinar com quem vive consigo.</p>
+<p class="note" style="margin-top:14px">Os dados ficam apenas neste aparelho. Não são enviados para nós.</p>
+</section>
+
+<form id="form" class="grid">
+<section class="card">
+<h2>A sua casa</h2>
+<label for="pessoas">Pessoas em casa</label><input id="pessoas" type="number" min="1" max="12" value="2" required>
+<label class="check"><input id="criancas" type="checkbox"> Há crianças ou bebés</label>
+<label class="check"><input id="idosos" type="checkbox"> Há idosos ou pessoas com mobilidade reduzida</label>
+<label class="check"><input id="animais" type="checkbox"> Há animais de estimação</label>
+<label class="check"><input id="medicacao" type="checkbox"> Alguém toma medicação diária</label>
+</section>
+<section class="card">
+<h2>Riscos e contactos</h2>
+<label>Que riscos mais o preocupam?</label>
+<label class="check"><input type="checkbox" name="risco" value="sismo"> Sismo</label>
+<label class="check"><input type="checkbox" name="risco" value="apagao"> Apagão prolongado</label>
+<label class="check"><input type="checkbox" name="risco" value="incendio"> Incêndio</label>
+<label class="check"><input type="checkbox" name="risco" value="cheia"> Cheia ou inundação</label>
+<label for="encontro">Ponto de encontro perto de casa</label><input id="encontro" type="text" placeholder="Ex.: jardim em frente à escola">
+<label for="contacto">Contacto familiar fora da zona</label><input id="contacto" type="text" placeholder="Nome e número (opcional)">
+</section>
+<div class="actions"><button class="btn" type="submit">Criar o meu plano</button></div>
+</form>
+
+<section id="resultado" aria-live="polite"></section>
+<div class="actions" id="acoes" style="display:none;margin-bottom:50px">
+<button class="btn" id="imprimir" type="button">Imprimir / guardar PDF</button>
+<button class="btn ghost" id="partilhar" type="button">Partilhar</button>
+<a class="btn ghost" href="checklist.html" data-ev="click_checklist">Abrir checklist</a>
+</div>
+</main>
+<footer><div class="wrap"><p>Plano de referência geral. Não substitui as indicações da Proteção Civil. Em emergência, ligue 112.</p><p><a href="index.html">Protocolo 72</a> · <a href="amostra.html">Amostra do guia</a></p></div></footer>
+<script>
+var $=function(id){return document.getElementById(id)};
+var riscos={
+ sismo:['Identifique os locais mais seguros em cada divisão, longe de vidros e móveis altos.','Fixe estantes e objetos pesados que possam cair.','Depois de um sismo forte, esteja preparado para réplicas e siga as indicações oficiais.'],
+ apagao:['Tenha lanternas e pilhas acessíveis; evite velas.','Mantenha powerbanks carregados e um rádio a pilhas.','Abra o frigorífico o mínimo possível para conservar os alimentos.'],
+ incendio:['Combine duas saídas possíveis e um ponto de encontro exterior.','Mantenha documentos, medicação e chaves num local rápido de recolher.','Nunca volte a entrar num edifício em chamas para buscar objetos.'],
+ cheia:['Guarde documentos e equipamentos importantes em locais elevados e impermeáveis.','Nunca atravesse água em movimento, a pé ou de carro.','Desligue eletricidade e gás apenas se o puder fazer em segurança.']
+};
+$('form').addEventListener('submit',function(e){
+ e.preventDefault();
+ var n=Math.max(1,Math.min(12,parseInt($('pessoas').value,10)||1));
+ var extras=[];
+ if($('criancas').checked)extras.push('Alimentos, fraldas, leite ou itens de conforto para as crianças, conforme a idade.');
+ if($('idosos').checked)extras.push('Óculos, aparelhos auditivos, ajudas de mobilidade e uma lista de necessidades de cada pessoa.');
+ if($('animais').checked)extras.push('Água, comida, trela ou transportadora e cópia do boletim de vacinas dos animais.');
+ if($('medicacao').checked)extras.push('Medicação para pelo menos 7 dias, com lista de doses e horários.');
+ if(!extras.length)extras.push('Reveja se alguém tem necessidades específicas que devam entrar no plano.');
+ var escolhidos=[].slice.call(document.querySelectorAll('input[name=risco]:checked')).map(function(x){return x.value});
+ var riscoHtml=escolhidos.length?escolhidos.map(function(r){return '<h3>'+({sismo:'Sismo',apagao:'Apagão',incendio:'Incêndio',cheia:'Cheia'})[r]+'</h3><ul><li>'+riscos[r].join('</li><li>')+'</li></ul>'}).join(''):'<p>Escolha pelo menos um risco para receber recomendações específicas.</p>';
+ var encontro=$('encontro').value.trim()||'Definir e combinar com toda a família';
+ var contacto=$('contacto').value.trim()||'Definir um contacto fora da zona afetada';
+ $('resultado').innerHTML='<p><strong>PROTOCOLO 72 · PLANO FAMILIAR</strong></p><h2>Preparados para 72 horas</h2>'+
+ '<p><strong>Casa:</strong> '+n+' pessoa(s) · <strong>Água:</strong> pelo menos '+(n*9)+' litros · <strong>Comida:</strong> alimentos para 3 dias que não dependam de frio.</p>'+
+ '<h3>Primeiras decisões</h3><ul><li>Proteger pessoas antes de proteger objetos.</li><li>Seguir apenas fontes oficiais e ligar 112 em perigo imediato.</li><li>Enviar uma mensagem curta ao contacto de referência.</li><li>Reunir no ponto combinado: <strong>'+encontro.replace(/</g,'&lt;')+'</strong>.</li><li>Contacto fora da zona: <strong>'+contacto.replace(/</g,'&lt;')+'</strong>.</li></ul>'+
+ '<h3>Não esquecer na sua casa</h3><ul><li>'+extras.join('</li><li>')+'</li></ul>'+riscoHtml+
+ '<h3>Revisão</h3><p>Revise este plano de 6 em 6 meses: validades, pilhas, medicação, contactos e tamanho das roupas das crianças.</p>';
+ $('resultado').classList.add('show');$('acoes').style.display='block';
+ $('resultado').scrollIntoView({behavior:'smooth'});
+ try{localStorage.setItem('p72_plano_v1',JSON.stringify({n:n,encontro:encontro,contacto:contacto,criado:new Date().toISOString()}))}catch(err){}
+ if(window.gtag)gtag('event','plano_familiar_criado',{pessoas:n,riscos:escolhidos.join(',')});
+});
+$('imprimir').onclick=function(){if(window.gtag)gtag('event','plano_familiar_imprimir');window.print()};
+$('partilhar').onclick=function(){
+ var data={title:document.title,text:'Criei o plano familiar gratuito do Protocolo 72. Faça o da sua casa também.',url:location.href};
+ if(window.gtag)gtag('event','click_partilhar');
+ if(navigator.share)navigator.share(data).catch(function(){});
+ else if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(function(){$('partilhar').textContent='Link copiado'});
+};
+document.querySelectorAll('[data-ev]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag)gtag('event',a.getAttribute('data-ev'))})});
+if(window.gtag)gtag('event','plano_familiar_open');
+if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
+</script>
+</body>
+</html>
